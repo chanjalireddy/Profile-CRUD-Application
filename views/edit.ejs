@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <script src="https://unpkg.com/@tailwindcss/browser@4"></script>
+
+</head>
+<body>
+    <div class="w-full h-screen bg-zinc-800">
+        <h1 class="text-white p-5">Update user</h1>
+        <hr class="text-white">
+        
+
+        
+        <div class="w-full h-screen bg-zinc-800 p-10">
+            <form  action="/update/<%=user._id%>" method="post">  
+                
+            <input type="text" name="names" class= "w-100 h-10 block m-5 bg-zinc-700 rounded-lg outline-none text-white" placeholder="enter the name" value="<%=user.username%>" >
+        <input type="text" name="gmaill"class= "w-100 h-10 block m-5 bg-zinc-700 rounded-lg outline-none text-white" placeholder="enter the email" value="<%=user.email%>">
+        <input type="text" name="imgg" class= "w-100 h-10 ml-5 bg-zinc-700 rounded-lg outline-none text-white" placeholder="enter the image url" value="<%=user.image%>">
+            <input type="submit" value="update user" class="w-50 h-10 bg-yellow-700 m-5 rounded-sm text-black block cursor-pointer">
+                
+        </form>
+        </div>
+    
+        
+    </div>
+    
+</body>
+</html>
